@@ -2,6 +2,12 @@
 Changelog for package simple_grasping
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+0.6.1 (2026-12-13)
+------------------
+* update the includes for tf2_ros (`#24 <https://github.com/mikeferguson/simple_grasping/issues/24>`_)
+* add CI for lyrical (`#23 <https://github.com/mikeferguson/simple_grasping/issues/23>`_)
+* Contributors: Michael Ferguson
+
 0.6.0 (2026-01-24)
 ------------------
 * replace ament_target_dependencies (`#18 <https://github.com/mikeferguson/simple_grasping/issues/18>`_)

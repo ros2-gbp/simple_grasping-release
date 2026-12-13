@@ -1,3 +1,26 @@
+## simple_grasping (lyrical) - 0.6.1-1
+
+The packages in the `simple_grasping` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release -r lyrical -t lyrical simple_grasping` on `Sun, 13 Dec 2026 21:05:41 -0000`
+
+The `simple_grasping` package was released.
+
+Version of package(s) in repository `simple_grasping`:
+
+- upstream repository: https://github.com/mikeferguson/simple_grasping.git
+- release repository: https://github.com/ros2-gbp/simple_grasping-release.git
+- rosdistro version: `0.6.0-3`
+- old version: `0.6.0-3`
+- new version: `0.6.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.0`
+- rosdep version: `0.26.0`
+- rosdistro version: `1.0.1`
+- vcstools version: `0.1.42`
+
+
 ## simple_grasping (rolling) - 0.6.0-1
 
 The packages in the `simple_grasping` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling -t rolling simple_grasping` on `Sat, 24 Jan 2026 18:22:50 -0000`
